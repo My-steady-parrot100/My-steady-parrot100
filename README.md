@@ -1,16 +1,18 @@
-## Hi there 👋
+# G'day mate 🦘
 
-<!--
-**My-steady-parrot100/My-steady-parrot100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **My-steady-parrot100**, a computer science student.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤔 Exploring new technologies
+- 🛠️ Build small, ship often
+- 🎨 Code is poetry
+- 🌟 Open source enthusiast
+
+## Tech
+
+`Kafka` `Python` `Neovim` `Zig` `JavaScript` `Actix`
+
+---
+
+_Merge commits make me sad._
